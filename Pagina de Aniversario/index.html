@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="estilos.css">
+    <title>Nuestro Primer Mes</title>
+</head>
+<body>
+    <div class="book">
+        <div class="page" id="p7">
+            <div class="card-inside">
+                <div class="text-content">
+                    <h3>¡Feliz 1er Mes!</h3>
+                    <p>Esto es solo el comienzo de nuestra historia. Te quiero muchísimo.</p>
+                    <div class="heart-mini"></div>
+                </div>
+            </div>
+        </div>
+
+        <input type="checkbox" id="c6">
+        <div class="page" id="p6">
+            <label class="open" for="c6"></label>
+            <div class="card-front"><h3>Me encanta cómo logras que todo sea más bonito cuando pasamos tiempo juntos. Gracias por cada risa compartida y por enseñarme a disfrutar la magia de los pequeños detalles</h3></div>
+            <div class="card-inside"><p>Gracias por permitirme habitar en tu corazón. No solo celebro 30 días, celebro la fortuna de que nuestras vidas hayan coincidido. ¡Feliz primer mes, mi amor!&#9829</p></div>
+        </div>
+
+        <input type="checkbox" id="c5">
+        <div class="page" id="p5">
+            <label class="open" for="c5"></label>
+            <div class="card-front"><h3>Si algun dia dudas de la mujer que eres, espero vuelvas a esta pagina, aqui encontraras la prueba de que alguien  pensando en ti realizo esto con mucho cariño y fuiste su mejor inspiracion &#9829 </h3></div>
+            <div class="card-inside"><p>Dicen que el tiempo es relativo, pero este mes a tu lado ha sido la prueba de que un instante puede ser eterno si se vive con la persona correcta.</p></div>
+        </div>
+
+        <input type="checkbox" id="c4">
+        <div class="page" id="p4">
+            <label class="open" for="c4"></label>
+            <div class="card-front"><h3>Me gusta tu forma de ser, me encanta tu sentido del humor, siento que contigo todo es mas bonito y porque llegaste en mi vida cuando sentia que era toda un monotonia y me hiciste disfrutar cada momento que hemos pasado</h3></div>
+            <div class="card-inside"><p>Se que esto no a sido facil para ti ya que has sentido mucho miedo, por temor a que te lastimen, yo no prometo ser perfecto pero si mejorar mis celos y poder ser la persona que quieres que este en tu vida</p></div>
+        </div>
+
+        <input type="checkbox" id="c3">
+        <div class="page" id="p3">
+            <label class="open" for="c3"></label>
+            <div class="card-front"><h3>No siempre se expresar lo que siento, quizas aveces me cuesta un poco pero por este medio quiero que sepas que me importas mas de lo que te imaginas </h3></div>
+            <div class="card-inside"><p>Este mes ha sido el más bonito de mi 2026.</p></div>
+        </div>
+
+        <input type="checkbox" id="c2">
+        <div class="page" id="p2">
+            <label class="open" for="c2"></label>
+            <div class="card-front"><h3>Esta libreta no es solo una pagina, es cada pensamiento bonito que tengo cuando pienso en ti, es mi forma de decirte que, desde que llegaste a mi vida te convertiste en una persona muy importante para mi &#9829</h3></div>
+            <div class="card-inside"><p>Hoy no es un dia cualquiera, hoy cumplimos nuestro primer mes, me agrada mucho haberte conocido y poder saber la gran mujer que eres en todos los sentidos</p></div>
+        </div>
+
+        <input type="checkbox" id="c1">
+        <div class="page" id="p1">
+            <label class="open" for="c1"></label>
+            <div class="card-front">
+                <div class="note">ALICIA HAZ CLICK AQUI PARA ABRIR &#9829</div>
+            </div>
+            <div class="card-inside">
+                <div class="text-content">
+                    <h2>¡Feliz 1 mes Mi Amor!</h2>
+                    <div class="heart-main"></div>
+                    <h4>Hecho con amor, código y mil sonrisas</h4>
+                    <h5>03/02/2026</h5>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.3.1/dist/confetti.browser.min.js"></script>
+    <script>
+        // Confetti al abrir la última página (página 6 que revela la 7)
+        document.getElementById('c6').addEventListener('change', function() {
+            if(this.checked) {
+                confetti({ particleCount: 200, spread: 80, origin: { y: 0.6 } });
+            }
+        });
+    </script>
+</body>
+</html>

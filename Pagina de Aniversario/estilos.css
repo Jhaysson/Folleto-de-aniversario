@@ -1,0 +1,104 @@
+@import url('https://fonts.googleapis.com/css2?family=Mochiy+Pop+P+One&display=swap');
+
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #f2acac;
+    font-family: 'Mochiy Pop P One', sans-serif;
+    margin: 0;
+}
+
+.book {
+    position: relative;
+    width: 320px;
+    height: 320px;
+    perspective: 2000px;
+}
+
+.page {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    transform-origin: left;
+    transition: transform 0.8s ease-in-out;
+    transform-style: preserve-3d;
+}
+
+.card-front, .card-inside {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    backface-visibility: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+    box-sizing: border-box;
+    text-align: center;
+    box-shadow: inset 10px 0 30px rgba(0,0,0,0.1);
+}
+
+.card-front {
+    background-color: #d04e4e;
+    color: white;
+    z-index: 2;
+    border: 1px solid #ba1c1c;
+}
+
+.card-inside {
+    background-color: #fff0f3;
+    transform: rotateY(180deg);
+    color: #333;
+    border: 1px solid #f2acac;
+}
+
+/* Lógica de apertura con Z-Index dinámico */
+#c1:checked ~ #p1 { transform: rotateY(-160deg); z-index: 10; }
+#c2:checked ~ #p2 { transform: rotateY(-155deg); z-index: 11; }
+#c3:checked ~ #p3 { transform: rotateY(-150deg); z-index: 12; }
+#c4:checked ~ #p4 { transform: rotateY(-145deg); z-index: 13; }
+#c5:checked ~ #p5 { transform: rotateY(-140deg); z-index: 14; }
+#c6:checked ~ #p6 { transform: rotateY(-135deg); z-index: 15; }
+
+/* Capas iniciales para que se vean apiladas */
+#p1 { z-index: 7; }
+#p2 { z-index: 6; }
+#p3 { z-index: 5; }
+#p4 { z-index: 4; }
+#p5 { z-index: 3; }
+#p6 { z-index: 2; }
+#p7 { z-index: 1; }
+
+.open {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    cursor: pointer;
+    z-index: 20;
+}
+
+input { display: none; }
+
+/* Animación del Corazón */
+.heart-main {
+    width: 40px;
+    height: 40px;
+    background: #d04e4e;
+    margin: 40px auto;
+    position: relative;
+    transform: rotate(-45deg);
+}
+.heart-main:before, .heart-main:after {
+    content: "";
+    width: 40px;
+    height: 40px;
+    background: #d04e4e;
+    border-radius: 50%;
+    position: absolute;
+}
+.heart-main:before { top: -20px; left: 0; }
+.heart-main:after { left: 20px; top: 0; }
